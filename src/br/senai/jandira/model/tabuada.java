@@ -1,4 +1,4 @@
-package br.senai.jandira;
+package br.senai.jandira.model;
 
 import java.util.Scanner;
 
