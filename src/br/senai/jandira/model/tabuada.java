@@ -5,9 +5,9 @@ import java.util.Scanner;
 
 public class tabuada {
 
-    int mutiplicando;
-    int mutiplicadorInicial;
-    int mutiplicadorFinal;
+    public int mutiplicando;
+    public int mutiplicadorInicial;
+    public int mutiplicadorFinal;
     String[] tabuada;
 
 
@@ -23,7 +23,7 @@ public class tabuada {
         Calculo();
     }
 
-    public void Calculo(){
+    public String[] Calculo(){
         int apoio = 0;
         if (mutiplicadorFinal < mutiplicadorInicial){
             apoio = mutiplicadorFinal;
@@ -38,10 +38,11 @@ public class tabuada {
         while (i < tamanho){
             int produto = mutiplicando * mutiplicadorInicial;
             tabuada[i] = mutiplicando + " X " + mutiplicadorInicial + " = " + produto;
-            mutiplicadorFinal = mutiplicadorInicial + 1;
-            i = i + 1;
-            Exibirdados();
+            mutiplicadorInicial++;
+            i++;
         }
+
+        return tabuada;
     }
 
     public void Exibirdados(){
